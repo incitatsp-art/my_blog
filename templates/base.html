@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+{# Служебная часть страницы: подключение стилей, кодировка, настройки экрана и заголовок вкладки #}
+<head>
+    {# Подключаем файл стилей style.css из папки static через url_for #}
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    {# Заголовок вкладки браузера: другие шаблоны могут переопределить его, иначе будет «Мой блог» #}
+    <title>{% block title %}Мой блог{% endblock %}</title>
+</head>
+
+{# Видимая часть страницы #}
+<body>
+    {# Общее навигационное меню, которое будет отображаться вверху на всех страницах сайта #}
+    <header>
+        <a href="{{ url_for('create') }}">Создать пост</a>
+        <a href="{{ url_for('home') }}">Главная</a>
+        <a href="{{ url_for('about') }}">О блоге</a>
+    </header>
+
+    {# Пустое «окно» для основного содержимого: сюда дочерние шаблоны подставляют свой контент #}
+    {% block content %}{% endblock %}
+</body>
+</html>

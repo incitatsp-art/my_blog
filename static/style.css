@@ -1,0 +1,108 @@
+/* Общие настройки всей страницы: шрифт, светло-серый фон, цвет текста,
+   ограничение ширины до 800px и выравнивание по центру экрана */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Верхняя шапка сайта: темно-синий фон, скругленные углы, отступ снизу
+   и выстраивание пунктов меню в одну горизонтальную линию с отступами */
+header {
+    background-color: #2c3e50;
+    padding: 15px 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+/* Ссылки внутри шапки: белый жирный текст без стандартного подчеркивания */
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Эффект при наведении мышки на ссылки в шапке: смена цвета на голубой */
+header a:hover {
+    color: #3498db;
+}
+
+/* Главный заголовок страницы (h1): темно-синий цвет и отступ снизу */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* Заголовки постов в списке (h2): небольшой отступ снизу */
+h2 {
+    margin-bottom: 8px;
+}
+
+/* Ссылки внутри заголовков постов: синий цвет и отключение подчеркивания */
+h2 a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+/* Эффект при наведении на заголовок поста: появляется нижнее подчеркивание */
+h2 a:hover {
+    text-decoration: underline;
+}
+
+/* Карточка формы создания поста: белый фон, внутренние отступы,
+   скругленные углы и легкая тень вокруг блока */
+form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Поля ввода заголовка и текста поста: растягиваются на 100% ширины формы,
+   имеют тонкую серую рамку, скругления и наследуют основной шрифт сайта */
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+/* Кнопка отправки формы: зеленый фон, белый жирный текст, без рамки,
+   скругленные края и курсор-указатель при наведении */
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Эффект при наведении на кнопку: фон становится чуть темнее */
+button:hover {
+    background-color: #219150;
+}
+
+/* Карточка отдельного поста: сохранение переносов строк (Enter) через pre-line,
+   белый фон, внутренние отступы, скругленные углы и легкая тень */
+article {
+    white-space: pre-line;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}

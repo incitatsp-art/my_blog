@@ -1,0 +1,30 @@
+{# Наследуем общий каркас страницы (шапку, меню и стили) из базового шаблона base.html #}
+{% extends "base.html" %}
+
+{# Задаем заголовок вкладки браузера #}
+{% block title %}Создать пост{% endblock %}
+
+{# Основное содержимое страницы создания поста #}
+{% block content %}
+    <h1>Новый пост</h1>
+
+    {# Форма отправки данных: method="POST" отправляет введенный текст на текущий адрес (/create) #}
+    <form method="POST">
+        {# Блок для ввода заголовка: атрибут name="title" нужен, чтобы Python смог забрать текст через request.form['title'] #}
+        <div>
+            <label for="title">Заголовок:</label><br>
+            <input type="text" id="title" name="title" required>
+        </div>
+        <br>
+
+        {# Блок для ввода основного текста: многострочное поле с атрибутом name="content" #}
+        <div>
+            <label for="content">Текст поста:</label><br>
+            <textarea id="content" name="content" rows="5" required></textarea>
+        </div>
+        <br>
+
+        {# Кнопка отправки формы на сервер #}
+        <button type="submit">Опубликовать</button>
+    </form>
+{% endblock %}
